@@ -74,7 +74,7 @@ PivotTables summarise the data by month, country, region and sales channel. Thes
 | Slicers | Interactive filtering |
 
 ## 10. Dashboard Preview
-<img width="1297" height="755" alt="Final Dashbourd Snapshot " src="https://github.com/user-attachments/assets/44f32568-5106-4af4-b6bf-96e419c75452" />
+<img width="1297" height="762" alt="Final_Dashbourd_Snapshot" src="https://github.com/user-attachments/assets/c003eb86-2e77-4b09-a8ad-94210b429374" />
 
 
 
